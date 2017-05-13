@@ -11,11 +11,11 @@
 
 6. Clone the Puyallup Family History Center repo: `git clone https://github.com/PuyallupStakeFamilyHistoryCenter/familyhistoryservice.git`
 
-7. ​Copy over necessary files that are excluded from repo (common.properties, keystore).
+7. ​Copy over necessary files that are excluded from repo _(common.properties, keystore)_.
 
-8. ​From the root directory of the application, run the following command to build the app: `mvn process-classes exec:exec -Dexec.args="-classpath %classpath org.puyallupfamilyhistorycenter.service.FamilyHistoryCacheServlet" -Dexec.executable=java`
+8. In Terminal switch to the _familyhistoryservice_ directory and run the following command to build the app: `mvn process-classes exec:exec -Dexec.args="-classpath %classpath org.puyallupfamilyhistorycenter.service.FamilyHistoryCacheServlet" -Dexec.executable=java`
 
-9. ​Open NetBeans IDE and add the FHC app as a project. Then run it through NetBeans to start the local server.
+9. ​Open NetBeans IDE and add familyhistoryservice as a project. Then run it through NetBeans to start the local server.
 
 10. ​To ensure the app is working correctly, navigate to these URL's in your browser: 
 * http://localhost:8080/presenter
