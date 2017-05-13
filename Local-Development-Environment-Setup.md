@@ -1,9 +1,9 @@
 ### For Mac Users
-1. ​Install homebrew: `​/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+1. ​Install Homebrew: `​/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 2. ​Install latest version of Java with JDK
 
-3. ​Using Brew intstall Maven: `brew install maven`
+3. ​Using Homebrew, intstall Maven: `brew install maven`
 
 4. ​Download NetBeans IDE
 
