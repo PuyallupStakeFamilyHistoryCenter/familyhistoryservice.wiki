@@ -7,7 +7,7 @@
 
 4. ​Download NetBeans IDE
 
-5. ​In Terminal, switch to the directory where you want to store NetBeans projects: `cd /PATH/TO/NETBEANS/PROJECT/DIR/`
+5. ​In Terminal, switch to the directory where you want to store NetBeans projects: `cd /Users/username/NetBeansProjects`
 
 6. Clone the FHC Repo: `git clone https://github.com/PuyallupStakeFamilyHistoryCenter/familyhistoryservice.git`
 
